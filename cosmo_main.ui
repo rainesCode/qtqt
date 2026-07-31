@@ -51,6 +51,20 @@
        </property>
       </widget>
      </item>
+     <item>
+      <widget class="QPushButton" name="change_white_btn">
+       <property name="text">
+        <string>белая тема</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="change_classic_btn">
+       <property name="text">
+        <string>обычная тема</string>
+       </property>
+      </widget>
+     </item>
     </layout>
    </widget>
    <widget class="QTableWidget" name="flight_table">
@@ -181,7 +195,7 @@
       <x>10</x>
       <y>419</y>
       <width>781</width>
-      <height>261</height>
+      <height>241</height>
      </rect>
     </property>
     <property name="title">
@@ -205,22 +219,16 @@
        </widget>
       </item>
       <item>
-       <spacer name="horizontalSpacer_4">
-        <property name="orientation">
-         <enum>Qt::Horizontal</enum>
+       <widget class="QLineEdit" name="age_input">
+        <property name="placeholderText">
+         <string>Введите возраст  пилота</string>
         </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
+       </widget>
       </item>
       <item>
-       <widget class="QPushButton" name="new_btn">
-        <property name="text">
-         <string>Добавить нового пилота</string>
+       <widget class="QLineEdit" name="exp_input">
+        <property name="placeholderText">
+         <string>Введите стаж  пилота</string>
         </property>
        </widget>
       </item>
@@ -237,37 +245,11 @@
      </property>
      <layout class="QHBoxLayout" name="horizontalLayout_5">
       <item>
-       <spacer name="horizontalSpacer_5">
-        <property name="orientation">
-         <enum>Qt::Horizontal</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
-      </item>
-      <item>
-       <widget class="QPushButton" name="del_btn">
-        <property name="text">
-         <string>Анулировать выбранный рейс</string>
+       <widget class="QLineEdit" name="bio_input">
+        <property name="placeholderText">
+         <string>Введите краткую биографию  пилота</string>
         </property>
        </widget>
-      </item>
-      <item>
-       <spacer name="horizontalSpacer_6">
-        <property name="orientation">
-         <enum>Qt::Horizontal</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
       </item>
      </layout>
     </widget>
@@ -282,25 +264,37 @@
      </property>
      <layout class="QHBoxLayout" name="horizontalLayout_7">
       <item>
-       <widget class="QLineEdit" name="age_input">
-        <property name="placeholderText">
-         <string>Введите возраст выбранного пилота</string>
+       <spacer name="horizontalSpacer_4">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="label_2">
+        <property name="text">
+         <string>Анулирование рейса</string>
         </property>
        </widget>
       </item>
       <item>
-       <widget class="QComboBox" name="combo_info_pilots">
-        <property name="editable">
-         <bool>false</bool>
+       <spacer name="horizontalSpacer_5">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
         </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLineEdit" name="exp_input">
-        <property name="placeholderText">
-         <string>Введите стаж выбранного пилота</string>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
         </property>
-       </widget>
+       </spacer>
       </item>
      </layout>
     </widget>
@@ -315,16 +309,9 @@
      </property>
      <layout class="QVBoxLayout" name="verticalLayout">
       <item>
-       <widget class="QLineEdit" name="bio_input">
-        <property name="placeholderText">
-         <string>Введите краткую биографию выбранного пилота</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="add_info_btn">
+       <widget class="QPushButton" name="del_btn">
         <property name="text">
-         <string>Добавить информацию о пилоте</string>
+         <string>Анулировать выбранный рейс</string>
         </property>
        </widget>
       </item>
@@ -341,37 +328,11 @@
      </property>
      <layout class="QHBoxLayout" name="horizontalLayout_8">
       <item>
-       <spacer name="horizontalSpacer_7">
-        <property name="orientation">
-         <enum>Qt::Horizontal</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
-      </item>
-      <item>
-       <widget class="QLabel" name="label_2">
+       <widget class="QPushButton" name="new_btn">
         <property name="text">
-         <string>Добавление информации о пилоте</string>
+         <string>Добавить нового пилота</string>
         </property>
        </widget>
-      </item>
-      <item>
-       <spacer name="horizontalSpacer_8">
-        <property name="orientation">
-         <enum>Qt::Horizontal</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
       </item>
      </layout>
     </widget>
